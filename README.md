@@ -377,10 +377,12 @@ webreplaybench/                BrowserGym tasks, oracle client, evaluation, data
 WebReplayBench was introduced with WebOperator. If you use it, please cite:
 
 ```bibtex
-@article{dihan2025weboperator,
+@article{dihan2026weboperator,
   title={WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment},
-  author={Dihan, Mahir Labib and Hashem, Tanzima and Ali, Mohammed Eunus and Parvez, Md Rizwan},
-  journal={arXiv preprint arXiv:2512.12692},
-  year={2025}
+  author={Mahir Labib Dihan and Tanzima Hashem and Mohammed Eunus Ali and Md Rizwan Parvez},
+  journal={Transactions on Machine Learning Research},
+  issn={2835-8856},
+  year={2026},
+  url={https://openreview.net/forum?id=tp81dokvO9}
 }
 ```
